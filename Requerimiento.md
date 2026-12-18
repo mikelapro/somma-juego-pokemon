@@ -1,6 +1,6 @@
-# Consigna
+# Consigna (prueba curso git1)
 
-Vas a crear un programa interactivo en Python que permita registrar y administrar un conjunto de misiones, tareas o desafíos.
+Vas a crear un programa interactivo en Python que permita registrar y administrar un conjunto de misiones, tareas o desafíos. (prueba curso git2)
 
 ## La temática es libre
 puedes basarte en el universo de un videojuego (Minecraft, Pokémon, Star Wars).
